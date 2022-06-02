@@ -39,3 +39,10 @@ where k1 = 11981.9479903 and k2 = -0.89389485
 <img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/angle_of_object/graph/degree_60_est.png" width="400" height="300">
 
 where k1 = 11971.15544348 and k2 = -0.90951861
+
+## 70 Degree
+
+<img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/angle_of_object/graph/degree_70_gen.png" width="400" height="300" align="left">
+<img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/angle_of_object/graph/degree_70_est.png" width="400" height="300">
+
+where k1 = 9353.90116377 and k2 = -0.73270896
