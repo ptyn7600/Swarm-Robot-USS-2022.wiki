@@ -76,9 +76,33 @@ The x-axis shows the sensor reading, and the y-axis shows the density of the sam
 
 So for now, we had (mean and std) to represent the data of given distance and angle. Those graphs below shows the overview of all the data we had.
 
-<img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/mean_overall_left.png" width="400" height="300" align="left">
-<img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/std_overall_right.png" width="400" height="300">
+<img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/mean_overall_left.png">
+<img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/std_overall_right.png">
 
+As you can see, data for 60 and 70 degrees are, again, off from the rest. Therefore, in later analysis, we will ignore data for those two angles. 
+
+## Third step
+### Surface For the Mean
+
+![](https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/leastSquareMethod-deleted6070/mean/3D_overall_look.png)
+
+
+<img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/leastSquareMethod-deleted6070/mean/0degree.png" width="400" height="300" align="left">
+<img src = "https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/leastSquareMethod-deleted6070/mean/30degree.png" width="400" height="300">
+
+
+![](https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/leastSquareMethod-deleted6070/mean/40degree.png)
+
+
+![](https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/leastSquareMethod-deleted6070/mean/50degree.png)
+
+
+![](https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/leastSquareMethod-deleted6070/mean/60degree.png)
+
+
+![](https://github.com/ptyn7600/Swarm-Robot-USS-2022/blob/main/Data/IR/Distribution/new/images/leastSquareMethod-deleted6070/mean/70degree.png)
+
+### Curve For the Standard Deviation
 
 
 
