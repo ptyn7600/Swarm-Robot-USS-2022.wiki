@@ -4,8 +4,8 @@
 ### []() <br/>
 
 # Ultrasonic Sensor
-### [Attempts]() <br/>
-### [Angle of the Object]() <br/>
+### [Attempts]()
+### [Angle of the Object]()
 
 
 # IR Sensor
